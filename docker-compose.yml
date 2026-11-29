@@ -1,0 +1,7 @@
+services:
+  kiranakhata-voice:
+    build: .
+    container_name: kiranakhata-voice
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
