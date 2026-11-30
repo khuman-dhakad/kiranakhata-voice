@@ -1,4 +1,5 @@
 # KiranaKhata Voice
+Live : https://kiranakhata-voice.vercel.app/
 
 A hands-free, voice-first digital credit (*udhaar*) ledger and low-stock reorder assistant built for small retail grocery (*kirana*) shopkeepers in India.
 
